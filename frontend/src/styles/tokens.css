@@ -1,0 +1,24 @@
+:root {
+  /* PulseDesk AI Monochromatic Design Tokens */
+  --pd-primary: #111111;
+  --pd-secondary: #666666;
+  --pd-tertiary: #121110;
+  --pd-neutral: #797676;
+
+  --pd-bg: #dedede;
+  --pd-card-bg: #f0eeee;
+  --pd-surface-white: #f7f6f6;
+  --pd-input-bg: #e8e6e6;
+
+  --pd-text-primary: #111111;
+  --pd-text-secondary: #777777;
+  --pd-border: #d2d0d0;
+
+  --pd-success: #222222;
+  --pd-warning: #777777;
+  --pd-danger: #b91c1c;
+
+  --pd-radius-card: 20px;
+  --pd-radius-control: 12px;
+  --pd-radius-pill: 9999px;
+}
